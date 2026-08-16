@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-body;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 35px,
+      rgba(21, 26, 45, 0.045) 36px
+    );
+  }
+
+  ::selection {
+    @apply bg-rule/20;
+  }
+}
+
+@layer utilities {
+  .rule-top {
+    border-top: 1px solid theme("colors.line");
+  }
+  .rule-bottom {
+    border-bottom: 1px solid theme("colors.line");
+  }
+}
