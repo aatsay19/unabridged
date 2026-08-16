@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const links = [
   { href: "/", label: "Index" },
@@ -18,12 +19,13 @@ export default function Nav() {
         >
           Unabridged
         </Link>
-        <nav className="flex gap-5 font-mono text-[11px] uppercase tracking-widest text-faint">
+        <nav className="flex items-center gap-5 font-mono text-[11px] uppercase tracking-widest text-faint">
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-rule">
               {l.label}
             </Link>
           ))}
+          <ThemeToggle />
         </nav>
       </div>
     </header>

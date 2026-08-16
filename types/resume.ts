@@ -4,6 +4,18 @@ export interface Bullet {
   tags: string[];
 }
 
+export type LocationType = "On-Site" | "Hybrid" | "Remote";
+
+export type EmploymentType =
+  | "Full-time"
+  | "Part-time"
+  | "Self-employed"
+  | "Freelance"
+  | "Contract"
+  | "Internship"
+  | "Apprenticeship"
+  | "Seasonal";
+
 export interface Position {
   id: string;
   company: string;
@@ -11,6 +23,9 @@ export interface Position {
   startDate: string; // "2022-03"
   endDate: string | null; // null = current
   location: string;
+  locationType: LocationType;
+  employmentType: EmploymentType;
+  skills: string[];
   bullets: Bullet[];
 }
 

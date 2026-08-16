@@ -17,6 +17,10 @@ export default function ExperienceCard({ position }: { position: Position }) {
       <p className="mt-1 font-mono text-xs uppercase tracking-widest text-rule">
         {position.company} · {position.location}
       </p>
+      <div className="mt-1.5 flex flex-wrap gap-1.5">
+        <TagChip label={position.locationType} />
+        <TagChip label={position.employmentType} />
+      </div>
 
       <ul className="mt-4 space-y-3">
         {position.bullets.map((b) => (
@@ -32,6 +36,17 @@ export default function ExperienceCard({ position }: { position: Position }) {
           </li>
         ))}
       </ul>
+
+      {position.skills.length > 0 && (
+        <div className="mt-5 flex flex-wrap items-center gap-2 rule-top pt-4">
+          <span className="font-mono text-[11px] uppercase tracking-widest text-faint">
+            Skills:
+          </span>
+          {position.skills.map((skill) => (
+            <TagChip key={skill} label={skill} />
+          ))}
+        </div>
+      )}
     </article>
   );
 }

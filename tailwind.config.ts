@@ -5,14 +5,15 @@ const config: Config = {
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
   ],
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
-        paper: "#EDEBE2",     // cool paper, not warm cream
-        ink: "#151A2D",       // near-black navy ink
-        rule: "#A13D2B",      // muted brick-red, ledger rule accent
-        faint: "#8A8778",     // muted stamp gray
-        line: "#C9C5B6",      // hairline rule color
+        paper: "rgb(var(--color-paper) / <alpha-value>)",
+        ink: "rgb(var(--color-ink) / <alpha-value>)",
+        rule: "rgb(var(--color-rule) / <alpha-value>)",
+        faint: "rgb(var(--color-faint) / <alpha-value>)",
+        line: "rgb(var(--color-line) / <alpha-value>)",
       },
       fontFamily: {
         display: ["var(--font-display)", "serif"],

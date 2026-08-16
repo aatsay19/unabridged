@@ -1,3 +1,19 @@
+:root {
+  --color-paper: 237 235 226;
+  --color-ink: 21 26 45;
+  --color-rule: 161 61 43;
+  --color-faint: 138 135 120;
+  --color-line: 201 197 182;
+}
+
+.dark {
+  --color-paper: 20 22 32;
+  --color-ink: 232 230 220;
+  --color-rule: 214 106 84;
+  --color-faint: 150 148 138;
+  --color-line: 51 54 68;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
